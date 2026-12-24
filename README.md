@@ -57,66 +57,66 @@ This repository tracks the leading **SaaS/commercial platforms** and **open-sour
 
 ## 🔓 Open-Source GitHub Projects (Sorted by Stars)
 
-*Sorted descending by GitHub star count. Click any star badge to view its stargazers.*
+*Sorted descending by GitHub Stars_Count. Click any Stars_Badge to view its stargazers.*
 
-- **[Outline (`outline/outline`)](https://github.com/outline/outline)** [![GitHub stars](https://img.shields.io/github/stars/outline/outline?style=social&color=white)](https://github.com/outline/outline/stargazers)  
+- **[Outline (`outline/outline`)](https://github.com/outline/outline)** [![GitHub_Stars](https://img.shields.io/github/stars/outline/outline?style=social&color=white)](https://github.com/outline/outline/stargazers)  
   Fast, collaborative open-source team wiki and knowledge base (Guru/Notion alternative) featuring nested collections, backlinks, SSO authentication, and instant full-text search.
 
-- **[LightRAG (`HKUDS/LightRAG`)](https://github.com/HKUDS/LightRAG)** [![GitHub stars](https://img.shields.io/github/stars/HKUDS/LightRAG?style=social&color=white)](https://github.com/HKUDS/LightRAG/stargazers)  
+- **[LightRAG (`HKUDS/LightRAG`)](https://github.com/HKUDS/LightRAG)** [![GitHub_Stars](https://img.shields.io/github/stars/HKUDS/LightRAG?style=social&color=white)](https://github.com/HKUDS/LightRAG/stargazers)  
   Fast, incremental open-source GraphRAG framework combining dual-level (low-level entity and high-level theme) knowledge graph retrieval with vector search at a fraction of token costs.
 
-- **[Microsoft GraphRAG (`microsoft/graphrag`)](https://github.com/microsoft/graphrag)** [![GitHub stars](https://img.shields.io/github/stars/microsoft/graphrag?style=social&color=white)](https://github.com/microsoft/graphrag/stargazers)  
+- **[Microsoft GraphRAG (`microsoft/graphrag`)](https://github.com/microsoft/graphrag)** [![GitHub_Stars](https://img.shields.io/github/stars/microsoft/graphrag?style=social&color=white)](https://github.com/microsoft/graphrag/stargazers)  
   Pioneering open-source modular graph-based Retrieval-Augmented Generation system that extracts entities, relationships, and hierarchical community summaries from unstructured enterprise text.
 
-- **[Cognee (`topoteretes/cognee`)](https://github.com/topoteretes/cognee)** [![GitHub stars](https://img.shields.io/github/stars/topoteretes/cognee?style=social&color=white)](https://github.com/topoteretes/cognee/stargazers)  
+- **[Cognee (`topoteretes/cognee`)](https://github.com/topoteretes/cognee)** [![GitHub_Stars](https://img.shields.io/github/stars/topoteretes/cognee?style=social&color=white)](https://github.com/topoteretes/cognee/stargazers)  
   Developer-friendly open-source AI memory and knowledge graph engine in Python transforming documents, conversations, and structured data into interconnected graph + vector stores.
 
-- **[Onyx / Danswer (`onyx-dot-app/onyx`)](https://github.com/onyx-dot-app/onyx)** [![GitHub stars](https://img.shields.io/github/stars/onyx-dot-app/onyx?style=social&color=white)](https://github.com/onyx-dot-app/onyx/stargazers)  
+- **[Onyx / Danswer (`onyx-dot-app/onyx`)](https://github.com/onyx-dot-app/onyx)** [![GitHub_Stars](https://img.shields.io/github/stars/onyx-dot-app/onyx?style=social&color=white)](https://github.com/onyx-dot-app/onyx/stargazers)  
   Premier open-source enterprise knowledge assistant and Glean alternative connecting 40+ workplace tools (Slack, Drive, Confluence, Jira, GitHub) with strict document-level RBAC.
 
-- **[Graphiti (`getzep/graphiti`)](https://github.com/getzep/graphiti)** [![GitHub stars](https://img.shields.io/github/stars/getzep/graphiti?style=social&color=white)](https://github.com/getzep/graphiti/stargazers)  
+- **[Graphiti (`getzep/graphiti`)](https://github.com/getzep/graphiti)** [![GitHub_Stars](https://img.shields.io/github/stars/getzep/graphiti?style=social&color=white)](https://github.com/getzep/graphiti/stargazers)  
   Open-source framework for building temporally aware, real-time knowledge graphs for AI agents—continuously tracking how facts and relationships evolve over time.
 
-- **[Dgraph (`dgraph-io/dgraph`)](https://github.com/dgraph-io/dgraph)** [![GitHub stars](https://img.shields.io/github/stars/dgraph-io/dgraph?style=social&color=white)](https://github.com/dgraph-io/dgraph/stargazers)  
+- **[Dgraph (`dgraph-io/dgraph`)](https://github.com/dgraph-io/dgraph)** [![GitHub_Stars](https://img.shields.io/github/stars/dgraph-io/dgraph?style=social&color=white)](https://github.com/dgraph-io/dgraph/stargazers)  
   Distributed, horizontally scalable open-source native GraphQL and graph database built in Go with ACID transactions, Raft consensus, and low-latency deep joins.
 
-- **[Neo4j Community Edition (`neo4j/neo4j`)](https://github.com/neo4j/neo4j)** [![GitHub stars](https://img.shields.io/github/stars/neo4j/neo4j?style=social&color=white)](https://github.com/neo4j/neo4j/stargazers)  
+- **[Neo4j Community Edition (`neo4j/neo4j`)](https://github.com/neo4j/neo4j)** [![GitHub_Stars](https://img.shields.io/github/stars/neo4j/neo4j?style=social&color=white)](https://github.com/neo4j/neo4j/stargazers)  
   Flagship open-source native property graph database featuring ACID transactions, the declarative Cypher query language, built-in HNSW vector search, and APOC graph procedures.
 
-- **[ArangoDB (`arangodb/arangodb`)](https://github.com/arangodb/arangodb)** [![GitHub stars](https://img.shields.io/github/stars/arangodb/arangodb?style=social&color=white)](https://github.com/arangodb/arangodb/stargazers)  
+- **[ArangoDB (`arangodb/arangodb`)](https://github.com/arangodb/arangodb)** [![GitHub_Stars](https://img.shields.io/github/stars/arangodb/arangodb?style=social&color=white)](https://github.com/arangodb/arangodb/stargazers)  
   Native multi-model open-source database combining graph, document, and key-value data models with a unified AQL query language and built-in GraphRAG/vector capabilities.
 
-- **[NebulaGraph (`vesoft-inc/nebula`)](https://github.com/vesoft-inc/nebula)** [![GitHub stars](https://img.shields.io/github/stars/vesoft-inc/nebula?style=social&color=white)](https://github.com/vesoft-inc/nebula/stargazers)  
+- **[NebulaGraph (`vesoft-inc/nebula`)](https://github.com/vesoft-inc/nebula)** [![GitHub_Stars](https://img.shields.io/github/stars/vesoft-inc/nebula?style=social&color=white)](https://github.com/vesoft-inc/nebula/stargazers)  
   Distributed, cloud-native open-source graph database built in C++ capable of hosting super-large graphs with hundreds of billions of vertices and trillions of edges at millisecond latency.
 
-- **[FalkorDB (`FalkorDB/FalkorDB`)](https://github.com/FalkorDB/FalkorDB)** [![GitHub stars](https://img.shields.io/github/stars/FalkorDB/FalkorDB?style=social&color=white)](https://github.com/FalkorDB/FalkorDB/stargazers)  
+- **[FalkorDB (`FalkorDB/FalkorDB`)](https://github.com/FalkorDB/FalkorDB)** [![GitHub_Stars](https://img.shields.io/github/stars/FalkorDB/FalkorDB?style=social&color=white)](https://github.com/FalkorDB/FalkorDB/stargazers)  
   Low-latency open-source property graph database using sparse adjacency matrices and linear algebra (GraphBLAS) engineered specifically for high-speed GraphRAG knowledge retrieval.
 
-- **[JanusGraph (`JanusGraph/janusgraph`)](https://github.com/JanusGraph/janusgraph)** [![GitHub stars](https://img.shields.io/github/stars/JanusGraph/janusgraph?style=social&color=white)](https://github.com/JanusGraph/janusgraph/stargazers)  
+- **[JanusGraph (`JanusGraph/janusgraph`)](https://github.com/JanusGraph/janusgraph)** [![GitHub_Stars](https://img.shields.io/github/stars/JanusGraph/janusgraph?style=social&color=white)](https://github.com/JanusGraph/janusgraph/stargazers)  
   Scalable open-source distributed graph database optimized for storing and querying graphs with hundreds of billions of vertices and edges across multi-machine clusters (Cassandra, HBase, ScyllaDB).
 
-- **[Neo4j LLM Graph Builder (`neo4j-labs/llm-graph-builder`)](https://github.com/neo4j-labs/llm-graph-builder)** [![GitHub stars](https://img.shields.io/github/stars/neo4j-labs/llm-graph-builder?style=social&color=white)](https://github.com/neo4j-labs/llm-graph-builder/stargazers)  
+- **[Neo4j LLM Graph Builder (`neo4j-labs/llm-graph-builder`)](https://github.com/neo4j-labs/llm-graph-builder)** [![GitHub_Stars](https://img.shields.io/github/stars/neo4j-labs/llm-graph-builder?style=social&color=white)](https://github.com/neo4j-labs/llm-graph-builder/stargazers)  
   Open-source application turning unstructured PDFs, docs, and web pages into structured Neo4j knowledge graphs using LLMs, entity extraction, and GraphRAG chat.
 
-- **[Apache AGE (`apache/age`)](https://github.com/apache/age)** [![GitHub stars](https://img.shields.io/github/stars/apache/age?style=social&color=white)](https://github.com/apache/age/stargazers)  
+- **[Apache AGE (`apache/age`)](https://github.com/apache/age)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/age?style=social&color=white)](https://github.com/apache/age/stargazers)  
   Open-source PostgreSQL extension adding openCypher property graph storage and multi-hop traversal queries directly alongside relational SQL tables and `pgvector` embeddings.
 
-- **[Memgraph (`memgraph/memgraph`)](https://github.com/memgraph/memgraph)** [![GitHub stars](https://img.shields.io/github/stars/memgraph/memgraph?style=social&color=white)](https://github.com/memgraph/memgraph/stargazers)  
+- **[Memgraph (`memgraph/memgraph`)](https://github.com/memgraph/memgraph)** [![GitHub_Stars](https://img.shields.io/github/stars/memgraph/memgraph?style=social&color=white)](https://github.com/memgraph/memgraph/stargazers)  
   Ultra-fast, in-memory open-source property graph database written in C++ supporting openCypher, streaming ingestion from Kafka/Redpanda, and real-time MAGE graph algorithms.
 
-- **[Kuzu (`kuzudb/kuzu`)](https://github.com/kuzudb/kuzu)** [![GitHub stars](https://img.shields.io/github/stars/kuzudb/kuzu?style=social&color=white)](https://github.com/kuzudb/kuzu/stargazers)  
+- **[Kuzu (`kuzudb/kuzu`)](https://github.com/kuzudb/kuzu)** [![GitHub_Stars](https://img.shields.io/github/stars/kuzudb/kuzu?style=social&color=white)](https://github.com/kuzudb/kuzu/stargazers)  
   Embeddable, ultra-fast open-source property graph database written in C++ ("the DuckDB of graph databases") supporting Cypher and vectorized execution.
 
-- **[TerminusDB (`terminusdb/terminusdb`)](https://github.com/terminusdb/terminusdb)** [![GitHub stars](https://img.shields.io/github/stars/terminusdb/terminusdb?style=social&color=white)](https://github.com/terminusdb/terminusdb/stargazers)  
+- **[TerminusDB (`terminusdb/terminusdb`)](https://github.com/terminusdb/terminusdb)** [![GitHub_Stars](https://img.shields.io/github/stars/terminusdb/terminusdb?style=social&color=white)](https://github.com/terminusdb/terminusdb/stargazers)  
   Open-source, Git-like versioned knowledge graph and document database written in Rust and Prolog supporting branching, merging, diffing, and strict schema validation.
 
-- **[Oxigraph (`oxigraph/oxigraph`)](https://github.com/oxigraph/oxigraph)** [![GitHub stars](https://img.shields.io/github/stars/oxigraph/oxigraph?style=social&color=white)](https://github.com/oxigraph/oxigraph/stargazers)  
+- **[Oxigraph (`oxigraph/oxigraph`)](https://github.com/oxigraph/oxigraph)** [![GitHub_Stars](https://img.shields.io/github/stars/oxigraph/oxigraph?style=social&color=white)](https://github.com/oxigraph/oxigraph/stargazers)  
   Modern, lightweight open-source RDF triple store and SPARQL 1.1 graph database written in Rust backed by RocksDB with Python, JavaScript/Wasm, and CLI bindings.
 
-- **[Apache Jena (`apache/jena`)](https://github.com/apache/jena)** [![GitHub stars](https://img.shields.io/github/stars/apache/jena?style=social&color=white)](https://github.com/apache/jena/stargazers)  
+- **[Apache Jena (`apache/jena`)](https://github.com/apache/jena)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/jena?style=social&color=white)](https://github.com/apache/jena/stargazers)  
   Industry-standard open-source Java framework for building Semantic Web and Linked Data applications—featuring the TDB2 triple store, Fuseki SPARQL server, and OWL/RDFS reasoners.
 
-- **[OpenLink Virtuoso (`openlink/virtuoso-opensource`)](https://github.com/openlink/virtuoso-opensource)** [![GitHub stars](https://img.shields.io/github/stars/openlink/virtuoso-opensource?style=social&color=white)](https://github.com/openlink/virtuoso-opensource/stargazers)  
+- **[OpenLink Virtuoso (`openlink/virtuoso-opensource`)](https://github.com/openlink/virtuoso-opensource)** [![GitHub_Stars](https://img.shields.io/github/stars/openlink/virtuoso-opensource?style=social&color=white)](https://github.com/openlink/virtuoso-opensource/stargazers)  
   High-performance open-source hybrid multi-model database and RDF quad store powering DBpedia and large-scale enterprise Linked Data SPARQL endpoints.
 
 ---
@@ -145,4 +145,4 @@ Thank you for exploring **Awesome Enterprise Knowledge Graph**! If you find this
 
 ## ⚠️ Disclaimer
 
-Pricing, valuations, and GitHub star counts are point-in-time estimates (December 2026) compiled from public sources and may change. Always verify current pricing and licensing on the respective vendor's official website.
+Pricing, valuations, and GitHub Stars_Counts are point-in-time estimates (December 2026) compiled from public sources and may change. Always verify current pricing and licensing on the respective vendor's official website.
