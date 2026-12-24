@@ -1,190 +1,131 @@
-# Awesome-Enterprise-Knowledge-Graph
+<p align="center">
+  <img src="assets/banner.svg" alt="Awesome Enterprise Knowledge Graph Banner" width="100%" />
+</p>
 
-## Top Enterprise Knowledge Graph Ecosystem
+<p align="center">
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a><a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Enterprise-Knowledge-Graph/pulls"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen?style=for-the-badge" alt="PRs Welcome" /></a>
+  <img src="https://img.shields.io/badge/Last%20Updated-December%202026-blue?style=for-the-badge" alt="Last Updated" />
+</p>
 
+# 🧠 Awesome Enterprise Knowledge Graph
 
+**Curated List of Enterprise Knowledge Graph SaaS Platforms, Graph Databases, RDF/SPARQL Triple Stores, Semantic Ontologies & Open-Source GraphRAG Frameworks**
 
-**Curated List of SaaS/Commercial Products & Open-Source GitHub Projects**  
+*Focused on Native Property Graphs, RDF/SPARQL Triple-Store Databases, Semantic Ontologies, GraphRAG & AI Knowledge Engines, Enterprise Knowledge Search & Graph Visualization*
 
-*Focused on Native Property Graph & RDF/SPARQL Triple-Store Databases, Semantic Ontologies, GraphRAG & AI Knowledge Engines, Enterprise Knowledge Search & Graph Visualization*  
+This repository tracks the leading **SaaS/commercial platforms** and **open-source GitHub projects** for **Enterprise Knowledge Graphs (EKG)**. These graph databases, semantic ontology engines, and GraphRAG platforms model complex multi-hop relationships across corporate entities, documents, people, and operational systems—enabling semantic reasoning, automated entity extraction, Graph-enhanced Retrieval-Augmented Generation (GraphRAG), fraud/supply-chain link analysis, and permission-aware enterprise knowledge discovery.
 
-**Last updated: December 2026**
+---
 
+## 📑 Table of Contents
 
+- [📊 Sector Overview & Market Dynamics](#-sector-overview--market-dynamics)
+- [☁️ SaaS / Hosted Enterprise Knowledge Graph Platforms](#️-saas--hosted-enterprise-knowledge-graph-platforms)
+- [🔓 Open-Source GitHub Projects (Sorted by Stars)](#-open-source-github-projects-sorted-by-stars)
+- [🤝 How to Contribute](#-how-to-contribute)
+- [⚠️ Disclaimer](#️-disclaimer)
 
-This repository tracks notable **SaaS/commercial platforms** and **open-source projects** for **Enterprise Knowledge Graphs**. These graph databases, semantic ontology engines, and GraphRAG platforms model complex multi-hop relationships across corporate entities, documents, people, and operational systems—enabling semantic reasoning, automated entity extraction, Graph-enhanced Retrieval-Augmented Generation (GraphRAG), fraud/supply-chain link analysis, and permission-aware enterprise knowledge discovery.
+---
 
+## 📊 Sector Overview & Market Dynamics
 
+- **Estimated Market Size:** The global Enterprise Knowledge Graph (EKG) market is valued at **$1.7 billion to $3.5 billion in 2026** (up from $1.4B–$2.9B in 2025), growing at a **19%–30%+ CAGR** driven by enterprise Generative AI, GraphRAG grounding, and semantic data fabric adoption.
+- **Market Structure:** The sector is **moderately concentrated at the top, yet highly fragmented underneath**. Hyperscalers and large enterprise platforms (AWS, Palantir, Microsoft) command significant cloud/platform share alongside pure-play graph leader Neo4j, while dozens of specialized semantic, GraphRAG, and open-source vendors compete across custom ontologies and industry-specific entity-resolution niches.
 
-**Examples** include Palantir Foundry Ontology (Knowledge Graph), Neo4j AuraDB, Stardog, Amazon Neptune, TigerGraph, Ontotext GraphDB, Metaphor (Exa), Diffbot, Glean, and Guru (the category leaders). 
+---
 
+## ☁️ SaaS / Hosted Enterprise Knowledge Graph Platforms
 
+*Sorted descending by Company Size (Valuation / Revenue).*
 
-**Open-source emphasis**: This section is heavily expanded with every major active project for self-hosting, native property graph databases (Neo4j Community, Memgraph, Apache AGE, NebulaGraph, TerminusDB, FalkorDB), RDF/SPARQL semantic triple stores (Apache Jena, Oxigraph, Blazegraph, Virtuoso), GraphRAG & entity-extraction pipelines (Microsoft GraphRAG, LightRAG, Cognee), and enterprise knowledge portals (Onyx/Danswer, Outline) — ideal for knowledge engineers, AI/GraphRAG architects, data scientists, and enterprise ontologists.
+| Platform | Description | Company Size (Valuation / Revenue) | Starting Paid Pricing | Free Tier / Trial Limits |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Amazon Neptune](https://amazon.com)** | Fully managed AWS graph database service supporting Property Graph (openCypher, Gremlin) and W3C RDF (SPARQL) models alongside Neptune Analytics. | **~$2T+ market cap** (Amazon / AWS conglomerate; $100B+ AWS ARR) | **Neptune Serverless:** Starts at 1 NCU (~**$80/month** baseline); Provisioned `db.t3.medium`/`db.t4g.medium` (~**$250+/month**) | **30-day Free Trial (new users):** Up to 750 hours of `db.t3.medium` or `db.t4g.medium`, 10 million I/O requests, 1 GB database storage, and 1 GB backup storage. |
+| **[Palantir Foundry Ontology](https://palantir.com)** | Enterprise semantic operating layer mapping real-world organizational objects, links, actions, and operational data into a live digital twin powering analytics and AIP agents. | **~$400B+ market cap** (NASDAQ: PLTR; ~$8.15B–$8.53B FY26 est. revenue) | Enterprise contracts (AWS Marketplace pay-as-you-go / custom enterprise agreements) | **Free Developer Tier (forever):** Up to 5 users, ~50–60 Ontology object/action types, throttled compute/API throughput (no credit card required). |
+| **[Glean](https://glean.com)** | Enterprise AI work assistant and knowledge graph indexing 100+ workplace SaaS apps, people relationships, and activity signals to deliver permission-aware answers. | **~$7.2B private valuation** ($300M+ ARR) | **Enterprise Flex / Core:** Reportedly **$50–$75/user/month** (quote-based) | **No free tier or self-serve trial:** Evaluated via sales-led **30–90 day Proof of Concept (POC)** (typically a paid engagement). |
+| **[Exa (formerly Metaphor)](https://exa.ai)** | Neural search and semantic web knowledge graph API trained to retrieve, structure, and synthesize deep web entities and research documents for AI agents. | **~$7.0B private valuation** ($100M+ ARR) | **Developer Plan:** Pay-as-you-go starting at **$5 minimum** prepaid credits ($4/1K Lite searches, $7/1K Auto searches) | **Starter Plan (free forever):** **$10/month** in free API credits (resets monthly, no rollover), 10 QPS, 50 active agent runs, plus $10 one-time onboarding bonus. |
+| **[Neo4j AuraDB](https://neo4j.com)** | Fully managed cloud native property graph database featuring Cypher querying, Graph Data Science algorithms, native vector indexes, and automated multi-region scaling. | **~$1.1B–$2.0B private valuation** (~$300M ARR) | **AuraDB Professional:** Starts at **$65/GB/month** (pay-as-you-go RAM sizing, 1 GB–128 GB) | **Free Forever Tier:** 1 instance, up to 200,000 nodes, 400,000 relationships, 1 GB storage; auto-pauses after 3 days of no writes (deleted after 30 days paused). |
+| **[TigerGraph Cloud](https://tigergraph.com)** | Distributed, native parallel graph database and analytics platform engineered for real-time deep-link traversal, GSQL queries, and large-scale enterprise entity resolution. | **~$417M–$600M private valuation** (~$30M–$83M ARR) | **TigerGraph Savanna:** Consumption-based above free tier; Community Edition self-hosted is free up to 300 GB | **Free Cloud Tier (forever):** Up to TG-4 (32 vCPUs / 256 GB RAM max), 1 Read/Write + 2 Read-Only workspaces, 1 manual backup; auto-stops after 1 hr inactivity (terminated after 7 days). |
+| **[Guru](https://getguru.com)** | AI-powered enterprise knowledge management and wiki platform verifying organizational knowledge cards and surfacing contextual answers inside Slack, Teams, and browsers. | **~$150M–$220M historical private valuation** | **Custom Enterprise:** Quote-based (last public self-serve rate was **$25/user/month** billed annually or **$30/user/month** monthly) | **No free tier or self-serve trial:** Evaluated via sales-led demo / custom pilot scoped with their team. |
+| **[Stardog](https://stardog.com)** | Enterprise Knowledge Graph platform uniting RDF/OWL semantic reasoning, virtualized data fabric querying across SQL/NoSQL sources, and Voicebox LLM integration. | **~$134M–$188M est. private valuation** (~$13M–$27M ARR) | **Stardog Essentials / Enterprise:** Custom quote or AWS Marketplace consumption pricing | **Free Cloud Tier (forever):** 1 shared-cloud instance, up to 1 million stored edges, 3 databases, 3 Voicebox databases; **30-day free trial** on AWS Marketplace Enterprise. |
+| **[Ontotext GraphDB](https://ontotext.com)** | Enterprise semantic graph database compliant with W3C RDF and SPARQL standards featuring OWL inference reasoning, text mining, and Talk to Your Graph LLM capabilities. | **PE-backed** (Integral Venture Partners; ~$11M–$20M est. annual revenue) | **Standard / Enterprise Edition:** Per-server-CPU-core licensing (quote-based) | **GraphDB Free (forever):** Unlimited RDF statements/storage, capped at **2 concurrent database queries** at any time (requires free license). |
+| **[Diffbot Knowledge Graph](https://diffbot.com)** | AI-constructed global knowledge graph continuously crawling and structuring billions of web entities (organizations, people, articles, products) into queryable graph APIs. | **~$40M est. private valuation** (~$3.1M–$3.8M annual revenue) | **Startup Plan:** Starts at **$299/month** (overages ~$0.001/credit) | **Free Plan (forever):** **10,000 credits/month** (1 credit/page extract, 25 credits/KG entity export or enhance), 1 concurrency thread, no credit card required. |
 
+---
 
+## 🔓 Open-Source GitHub Projects (Sorted by Stars)
 
-Contributions welcome! Open a PR to add/update entries. Keep descriptions factual and link to official sites.
+*Sorted descending by GitHub star count. Click any star badge to view its stargazers.*
 
-
-
-## Table of Contents
-
-- [SaaS/Hosted Platforms](#saashosted-platforms)
-
-- [Open-Source GitHub Projects](#open-source-github-projects)
-
-- [How to Contribute](#how-to-contribute)
-
-- [Disclaimer](#disclaimer)
-
-
-
-## SaaS/Hosted Platforms
-
-| Platform | Description | Starting Paid Pricing | Free Tier / Trial Limits |
-| :--- | :--- | :--- | :--- |
-| **[Palantir Foundry Ontology (Enterprise Knowledge Graph)](https://palantir.com)** | Enterprise semantic operating layer mapping real-world organizational objects, links, actions, and operational data into a live digital twin powering analytics and AIP agents. | Enterprise contracts (AWS Marketplace pay-as-you-go / custom enterprise agreements) | **Free Developer Tier (forever):** Up to 5 users, ~50–60 Ontology object/action types, throttled compute/API throughput (no credit card required). |
-| **[Neo4j AuraDB](https://neo4j.com)** | Fully managed cloud native property graph database featuring Cypher querying, Graph Data Science algorithms, native vector indexes, and automated multi-region scaling. | **AuraDB Professional:** Starts at **$65/GB/month** (pay-as-you-go RAM sizing, 1 GB–128 GB) | **Free Forever Tier:** 1 instance, up to 200,000 nodes, 400,000 relationships, 1 GB storage; auto-pauses after 3 days of no writes (deleted after 30 days paused). |
-| **[Stardog](https://stardog.com)** | Enterprise Knowledge Graph platform uniting RDF/OWL semantic reasoning, virtualized data fabric querying across SQL/NoSQL sources, and Voicebox LLM integration. | **Stardog Essentials / Enterprise:** Custom quote or AWS Marketplace consumption pricing | **Free Cloud Tier (forever):** 1 shared-cloud instance, up to 1 million stored edges, 3 databases, 3 Voicebox databases; **30-day free trial** on AWS Marketplace Enterprise. |
-| **[Amazon Neptune](https://amazon.com)** | Fully managed AWS graph database service supporting both Property Graph (openCypher, Gremlin) and W3C RDF (SPARQL) models alongside Neptune Analytics for in-memory graph science. | **Neptune Serverless:** Starts at 1 NCU (~**$80/month** baseline); Provisioned `db.t3.medium`/`db.t4g.medium` (~**$250+/month**) | **30-day Free Trial (new users):** Up to 750 hours of `db.t3.medium` or `db.t4g.medium`, 10 million I/O requests, 1 GB database storage, and 1 GB backup storage. |
-| **[TigerGraph Cloud](https://tigergraph.com)** | Distributed, native parallel graph database and analytics platform engineered for real-time deep-link traversal, GSQL queries, and large-scale enterprise entity resolution. | **TigerGraph Savanna:** Consumption-based above free tier; Community Edition self-hosted is free up to 300 GB | **Free Cloud Tier (forever):** Up to TG-4 (32 vCPUs / 256 GB RAM max), 1 Read/Write + 2 Read-Only workspaces, 1 manual backup; auto-stops after 1 hr inactivity (terminated after 7 days). |
-| **[Ontotext GraphDB](https://ontotext.com)** | Enterprise semantic graph database compliant with W3C RDF and SPARQL standards featuring OWL inference reasoning, text mining, and Talk to Your Graph LLM capabilities. | **Standard / Enterprise Edition:** Per-server-CPU-core licensing (quote-based) | **GraphDB Free (forever):** Unlimited RDF statements/storage, capped at **2 concurrent database queries** at any time (requires free license). |
-| **[Exa (formerly Metaphor)](https://exa.ai)** | Neural search and semantic web knowledge graph API trained to retrieve, structure, and synthesize deep web entities and research documents for AI agents. | **Developer Plan:** Pay-as-you-go starting at **$5 minimum** prepaid credits ($4/1K Lite searches, $7/1K Auto searches) | **Starter Plan (free forever):** **$10/month** in free API credits (resets monthly, no rollover), 10 QPS, 50 active agent runs, plus $10 one-time onboarding bonus. |
-| **[Diffbot Knowledge Graph](https://diffbot.com)** | AI-constructed global knowledge graph continuously crawling and structuring billions of web entities (organizations, people, articles, products) into queryable graph APIs. | **Startup Plan:** Starts at **$299/month** (overages ~$0.001/credit) | **Free Plan (forever):** **10,000 credits/month** (1 credit/page extract, 25 credits/KG entity export or enhance), 1 concurrency thread, no credit card required. |
-| **[Glean](https://glean.com)** | Enterprise AI work assistant and knowledge graph indexing 100+ workplace SaaS apps, people relationships, and activity signals to deliver permission-aware answers. | **Enterprise Flex / Core:** Reportedly **$50–$75/user/month** (quote-based) | **No free tier or self-serve trial:** Evaluated via sales-led **30–90 day Proof of Concept (POC)** (typically a paid engagement). |
-| **[Guru](https://getguru.com)** | AI-powered enterprise knowledge management and wiki platform verifying organizational knowledge cards and surfacing contextual answers inside Slack, Teams, and browsers. | **Custom Enterprise:** Quote-based (last public self-serve rate was **$25/user/month** billed annually or **$30/user/month** monthly) | **No free tier or self-serve trial:** Evaluated via sales-led demo / custom pilot scoped with their team. |
-
-
-
-## Open-Source GitHub Projects
-
-
-
-- **[Neo4j Community Edition (`neo4j/neo4j`)](https://github.com)**  
-
-  Flagship open-source native property graph database featuring ACID transactions, the declarative Cypher query language, built-in HNSW vector search, and APOC graph procedures.
-
-
-
-- **[Memgraph (`memgraph/memgraph`)](https://github.com)**  
-
-  Ultra-fast, in-memory open-source property graph database written in C++ supporting openCypher, streaming ingestion from Kafka/Redpanda, and real-time MAGE graph algorithms.
-
-
-
-- **[Apache AGE (`apache/age`)](https://github.com)**  
-
-  Open-source PostgreSQL extension adding openCypher property graph storage and multi-hop traversal queries directly alongside relational SQL tables and `pgvector` embeddings.
-
-
-
-- **[FalkorDB (`FalkorDB/FalkorDB`)](https://github.com)**  
-
-  Low-latency open-source property graph database using sparse adjacency matrices and linear algebra (GraphBLAS) engineered specifically for high-speed GraphRAG knowledge retrieval.
-
-
-
-- **[NebulaGraph (`vesoft-inc/nebula`)](https://github.com)**  
-
-  Distributed, cloud-native open-source graph database built in C++ capable of hosting super-large graphs with hundreds of billions of vertices and trillions of edges at millisecond latency.
-
-
-
-- **[TerminusDB (`terminusdb/terminusdb`)](https://github.com)**  
-
-  Open-source, Git-like versioned knowledge graph and document database written in Rust and Prolog supporting branching, merging, diffing, and strict schema validation.
-
-
-
-- **[Apache Jena (`apache/jena`)](https://github.com)**  
-
-  Industry-standard open-source Java framework for building Semantic Web and Linked Data applications—featuring the TDB2 triple store, Fuseki SPARQL server, and OWL/RDFS reasoners.
-
-
-
-- **[Oxigraph (`oxigraph/oxigraph`)](https://github.com)**  
-
-  Modern, lightweight open-source RDF triple store and SPARQL 1.1 graph database written in Rust backed by RocksDB with Python, JavaScript/Wasm, and CLI bindings.
-
-
-
-- **[OpenLink Virtuoso (`openlink/virtuoso-opensource`)](https://github.com)**  
-
-  High-performance open-source hybrid multi-model database and RDF quad store powering DBpedia and large-scale enterprise Linked Data SPARQL endpoints.
-
-
-
-- **[Microsoft GraphRAG (`microsoft/graphrag`)](https://github.com)**  
-
-  Pioneering open-source modular graph-based Retrieval-Augmented Generation system that extracts entities, relationships, and hierarchical community summaries from unstructured enterprise text.
-
-
-
-- **[LightRAG (`HKUDS/LightRAG`)](https://github.com)**  
-
-  Fast, incremental open-source GraphRAG framework combining dual-level (low-level entity and high-level theme) knowledge graph retrieval with vector search at a fraction of token costs.
-
-
-
-- **[Cognee (`topoteretes/cognee`)](https://github.com)**  
-
-  Developer-friendly open-source AI memory and knowledge graph engine in Python transforming documents, conversations, and structured data into interconnected graph + vector stores.
-
-
-
-- **[Graphiti (`getzep/graphiti`)](https://github.com)**  
-
-  Open-source framework for building temporally aware, real-time knowledge graphs for AI agents—continuously tracking how facts and relationships evolve over time.
-
-
-
-- **[Onyx / Danswer (`onyx-dot-app/onyx`)](https://github.com)**  
-
-  Premier open-source enterprise knowledge assistant and Glean alternative connecting 40+ workplace tools (Slack, Drive, Confluence, Jira, GitHub) with strict document-level RBAC.
-
-
-
-- **[Outline (`outline/outline`)](https://github.com)**  
-
+- **[Outline (`outline/outline`)](https://github.com/outline/outline)** [![GitHub stars](https://img.shields.io/github/stars/outline/outline?style=social&color=white)](https://github.com/outline/outline/stargazers)  
   Fast, collaborative open-source team wiki and knowledge base (Guru/Notion alternative) featuring nested collections, backlinks, SSO authentication, and instant full-text search.
 
+- **[LightRAG (`HKUDS/LightRAG`)](https://github.com/HKUDS/LightRAG)** [![GitHub stars](https://img.shields.io/github/stars/HKUDS/LightRAG?style=social&color=white)](https://github.com/HKUDS/LightRAG/stargazers)  
+  Fast, incremental open-source GraphRAG framework combining dual-level (low-level entity and high-level theme) knowledge graph retrieval with vector search at a fraction of token costs.
 
+- **[Microsoft GraphRAG (`microsoft/graphrag`)](https://github.com/microsoft/graphrag)** [![GitHub stars](https://img.shields.io/github/stars/microsoft/graphrag?style=social&color=white)](https://github.com/microsoft/graphrag/stargazers)  
+  Pioneering open-source modular graph-based Retrieval-Augmented Generation system that extracts entities, relationships, and hierarchical community summaries from unstructured enterprise text.
 
-- **[ArangoDB (`arangodb/arangodb`)](https://github.com)**  
+- **[Cognee (`topoteretes/cognee`)](https://github.com/topoteretes/cognee)** [![GitHub stars](https://img.shields.io/github/stars/topoteretes/cognee?style=social&color=white)](https://github.com/topoteretes/cognee/stargazers)  
+  Developer-friendly open-source AI memory and knowledge graph engine in Python transforming documents, conversations, and structured data into interconnected graph + vector stores.
 
-  Scalable open-source multi-model database natively uniting property graphs, JSON documents, and key-value stores under a single declarative query language (AQL).
+- **[Onyx / Danswer (`onyx-dot-app/onyx`)](https://github.com/onyx-dot-app/onyx)** [![GitHub stars](https://img.shields.io/github/stars/onyx-dot-app/onyx?style=social&color=white)](https://github.com/onyx-dot-app/onyx/stargazers)  
+  Premier open-source enterprise knowledge assistant and Glean alternative connecting 40+ workplace tools (Slack, Drive, Confluence, Jira, GitHub) with strict document-level RBAC.
 
+- **[Graphiti (`getzep/graphiti`)](https://github.com/getzep/graphiti)** [![GitHub stars](https://img.shields.io/github/stars/getzep/graphiti?style=social&color=white)](https://github.com/getzep/graphiti/stargazers)  
+  Open-source framework for building temporally aware, real-time knowledge graphs for AI agents—continuously tracking how facts and relationships evolve over time.
 
+- **[Dgraph (`dgraph-io/dgraph`)](https://github.com/dgraph-io/dgraph)** [![GitHub stars](https://img.shields.io/github/stars/dgraph-io/dgraph?style=social&color=white)](https://github.com/dgraph-io/dgraph/stargazers)  
+  Distributed, horizontally scalable open-source native GraphQL and graph database built in Go with ACID transactions, Raft consensus, and low-latency deep joins.
 
-- **[SurrealDB (`surrealdb/surrealdb`)](https://github.com)**  
+- **[Neo4j Community Edition (`neo4j/neo4j`)](https://github.com/neo4j/neo4j)** [![GitHub stars](https://img.shields.io/github/stars/neo4j/neo4j?style=social&color=white)](https://github.com/neo4j/neo4j/stargazers)  
+  Flagship open-source native property graph database featuring ACID transactions, the declarative Cypher query language, built-in HNSW vector search, and APOC graph procedures.
 
-  Modern multi-model open-source database written in Rust uniting relational tables, schemafull documents, native graph relations, and real-time live queries.
+- **[ArangoDB (`arangodb/arangodb`)](https://github.com/arangodb/arangodb)** [![GitHub stars](https://img.shields.io/github/stars/arangodb/arangodb?style=social&color=white)](https://github.com/arangodb/arangodb/stargazers)  
+  Native multi-model open-source database combining graph, document, and key-value data models with a unified AQL query language and built-in GraphRAG/vector capabilities.
 
+- **[NebulaGraph (`vesoft-inc/nebula`)](https://github.com/vesoft-inc/nebula)** [![GitHub stars](https://img.shields.io/github/stars/vesoft-inc/nebula?style=social&color=white)](https://github.com/vesoft-inc/nebula/stargazers)  
+  Distributed, cloud-native open-source graph database built in C++ capable of hosting super-large graphs with hundreds of billions of vertices and trillions of edges at millisecond latency.
 
+- **[FalkorDB (`FalkorDB/FalkorDB`)](https://github.com/FalkorDB/FalkorDB)** [![GitHub stars](https://img.shields.io/github/stars/FalkorDB/FalkorDB?style=social&color=white)](https://github.com/FalkorDB/FalkorDB/stargazers)  
+  Low-latency open-source property graph database using sparse adjacency matrices and linear algebra (GraphBLAS) engineered specifically for high-speed GraphRAG knowledge retrieval.
 
-- **[Dgraph (`dgraph-io/dgraph`)](https://github.com)**  
+- **[JanusGraph (`JanusGraph/janusgraph`)](https://github.com/JanusGraph/janusgraph)** [![GitHub stars](https://img.shields.io/github/stars/JanusGraph/janusgraph?style=social&color=white)](https://github.com/JanusGraph/janusgraph/stargazers)  
+  Scalable open-source distributed graph database optimized for storing and querying graphs with hundreds of billions of vertices and edges across multi-machine clusters (Cassandra, HBase, ScyllaDB).
 
-  Distributed, horizontally scalable open-source GraphQL-native graph database engineered in Go for low-latency deep traversals and multi-shard transactions.
+- **[Neo4j LLM Graph Builder (`neo4j-labs/llm-graph-builder`)](https://github.com/neo4j-labs/llm-graph-builder)** [![GitHub stars](https://img.shields.io/github/stars/neo4j-labs/llm-graph-builder?style=social&color=white)](https://github.com/neo4j-labs/llm-graph-builder/stargazers)  
+  Open-source application turning unstructured PDFs, docs, and web pages into structured Neo4j knowledge graphs using LLMs, entity extraction, and GraphRAG chat.
 
+- **[Apache AGE (`apache/age`)](https://github.com/apache/age)** [![GitHub stars](https://img.shields.io/github/stars/apache/age?style=social&color=white)](https://github.com/apache/age/stargazers)  
+  Open-source PostgreSQL extension adding openCypher property graph storage and multi-hop traversal queries directly alongside relational SQL tables and `pgvector` embeddings.
 
+- **[Memgraph (`memgraph/memgraph`)](https://github.com/memgraph/memgraph)** [![GitHub stars](https://img.shields.io/github/stars/memgraph/memgraph?style=social&color=white)](https://github.com/memgraph/memgraph/stargazers)  
+  Ultra-fast, in-memory open-source property graph database written in C++ supporting openCypher, streaming ingestion from Kafka/Redpanda, and real-time MAGE graph algorithms.
 
-- **[Cytoscape.js (`cytoscape/cytoscape.js`) & Sigma.js (`jacomyal/sigma.js`)](https://github.com)**  
+- **[Kuzu (`kuzudb/kuzu`)](https://github.com/kuzudb/kuzu)** [![GitHub stars](https://img.shields.io/github/stars/kuzudb/kuzu?style=social&color=white)](https://github.com/kuzudb/kuzu/stargazers)  
+  Embeddable, ultra-fast open-source property graph database written in C++ ("the DuckDB of graph databases") supporting Cypher and vectorized execution.
 
-  Industry-standard open-source WebGL and Canvas JavaScript libraries for rendering and exploring massive interactive enterprise knowledge graphs in the browser.
+- **[TerminusDB (`terminusdb/terminusdb`)](https://github.com/terminusdb/terminusdb)** [![GitHub stars](https://img.shields.io/github/stars/terminusdb/terminusdb?style=social&color=white)](https://github.com/terminusdb/terminusdb/stargazers)  
+  Open-source, Git-like versioned knowledge graph and document database written in Rust and Prolog supporting branching, merging, diffing, and strict schema validation.
 
+- **[Oxigraph (`oxigraph/oxigraph`)](https://github.com/oxigraph/oxigraph)** [![GitHub stars](https://img.shields.io/github/stars/oxigraph/oxigraph?style=social&color=white)](https://github.com/oxigraph/oxigraph/stargazers)  
+  Modern, lightweight open-source RDF triple store and SPARQL 1.1 graph database written in Rust backed by RocksDB with Python, JavaScript/Wasm, and CLI bindings.
 
+- **[Apache Jena (`apache/jena`)](https://github.com/apache/jena)** [![GitHub stars](https://img.shields.io/github/stars/apache/jena?style=social&color=white)](https://github.com/apache/jena/stargazers)  
+  Industry-standard open-source Java framework for building Semantic Web and Linked Data applications—featuring the TDB2 triple store, Fuseki SPARQL server, and OWL/RDFS reasoners.
 
-- **[Apache TinkerPop (`apache/tinkerpop`)](https://github.com)**  
+- **[OpenLink Virtuoso (`openlink/virtuoso-opensource`)](https://github.com/openlink/virtuoso-opensource)** [![GitHub stars](https://img.shields.io/github/stars/openlink/virtuoso-opensource?style=social&color=white)](https://github.com/openlink/virtuoso-opensource/stargazers)  
+  High-performance open-source hybrid multi-model database and RDF quad store powering DBpedia and large-scale enterprise Linked Data SPARQL endpoints.
 
-  Vendor-agnostic open-source graph computing framework providing the Gremlin graph traversal language and JanusGraph interoperability across distributed storage backends.
+---
 
+## 🤝 How to Contribute
 
+Contributions are welcome! Open a Pull Request to add or update entries. Please keep descriptions factual, include official links, and follow the existing formatting.
 
-### Additional Strong Open-Source Options
+---
 
+## ⚠️ Disclaimer
 
-
-- **[JanusGraph (`JanusGraph/janusgraph`)](https://github.com)** — Scalable open-source distributed graph database backed by Cassandra, ScyllaDB, or HBase with Elasticsearch/OpenSearch indexing.
-
-- **[Kuzu (`kuzudb/kuzu`)](https://github.com)** — Embeddable, ultra-fast open-source property graph database written in C++ ("the DuckDB of graph databases") supporting Cypher and vectorized execution.
+Pricing, valuations, and GitHub star counts are point-in-time estimates (December 2026) compiled from public sources and may change. Always verify current pricing and licensing on the respective vendor's official website.
