@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Palantir Foundry Ontology (Enterprise Knowledge Graph)](https://palantir.com)**  
-
-  Enterprise semantic operating layer mapping real-world organizational objects, links, actions, and operational data into a live digital twin powering analytics and AIP agents.
-
-
-
-- **[Neo4j AuraDB](https://neo4j.com)**  
-
-  Fully managed cloud native property graph database featuring Cypher querying, Graph Data Science algorithms, native vector indexes, and automated multi-region scaling.
-
-
-
-- **[Stardog](https://stardog.com)**  
-
-  Enterprise Knowledge Graph platform uniting RDF/OWL semantic reasoning, virtualized data fabric querying across SQL/NoSQL sources, and Voicebox LLM integration.
-
-
-
-- **[Amazon Neptune](https://amazon.com)**  
-
-  Fully managed AWS graph database service supporting both Property Graph (openCypher, Gremlin) and W3C RDF (SPARQL) models alongside Neptune Analytics for in-memory graph science.
-
-
-
-- **[TigerGraph Cloud](https://tigergraph.com)**  
-
-  Distributed, native parallel graph database and analytics platform engineered for real-time deep-link traversal, GSQL queries, and large-scale enterprise entity resolution.
-
-
-
-- **[Ontotext GraphDB](https://ontotext.com)**  
-
-  Enterprise semantic graph database compliant with W3C RDF and SPARQL standards featuring OWL inference reasoning, text mining, and Talk to Your Graph LLM capabilities.
-
-
-
-- **[Exa (formerly Metaphor)](https://exa.ai)**  
-
-  Neural search and semantic web knowledge graph API trained to retrieve, structure, and synthesize deep web entities and research documents for AI agents.
-
-
-
-- **[Diffbot Knowledge Graph](https://diffbot.com)**  
-
-  AI-constructed global knowledge graph continuously crawling and structuring billions of web entities (organizations, people, articles, products) into queryable graph APIs.
-
-
-
-- **[Glean](https://glean.com)**  
-
-  Enterprise AI work assistant and knowledge graph indexing 100+ workplace SaaS apps, people relationships, and activity signals to deliver permission-aware answers.
-
-
-
-- **[Guru](https://getguru.com)**  
-
-  AI-powered enterprise knowledge management and wiki platform verifying organizational knowledge cards and surfacing contextual answers inside Slack, Teams, and browsers.
+| Platform | Description | Starting Paid Pricing | Free Tier / Trial Limits |
+| :--- | :--- | :--- | :--- |
+| **[Palantir Foundry Ontology (Enterprise Knowledge Graph)](https://palantir.com)** | Enterprise semantic operating layer mapping real-world organizational objects, links, actions, and operational data into a live digital twin powering analytics and AIP agents. | Enterprise contracts (AWS Marketplace pay-as-you-go / custom enterprise agreements) | **Free Developer Tier (forever):** Up to 5 users, ~50–60 Ontology object/action types, throttled compute/API throughput (no credit card required). |
+| **[Neo4j AuraDB](https://neo4j.com)** | Fully managed cloud native property graph database featuring Cypher querying, Graph Data Science algorithms, native vector indexes, and automated multi-region scaling. | **AuraDB Professional:** Starts at **$65/GB/month** (pay-as-you-go RAM sizing, 1 GB–128 GB) | **Free Forever Tier:** 1 instance, up to 200,000 nodes, 400,000 relationships, 1 GB storage; auto-pauses after 3 days of no writes (deleted after 30 days paused). |
+| **[Stardog](https://stardog.com)** | Enterprise Knowledge Graph platform uniting RDF/OWL semantic reasoning, virtualized data fabric querying across SQL/NoSQL sources, and Voicebox LLM integration. | **Stardog Essentials / Enterprise:** Custom quote or AWS Marketplace consumption pricing | **Free Cloud Tier (forever):** 1 shared-cloud instance, up to 1 million stored edges, 3 databases, 3 Voicebox databases; **30-day free trial** on AWS Marketplace Enterprise. |
+| **[Amazon Neptune](https://amazon.com)** | Fully managed AWS graph database service supporting both Property Graph (openCypher, Gremlin) and W3C RDF (SPARQL) models alongside Neptune Analytics for in-memory graph science. | **Neptune Serverless:** Starts at 1 NCU (~**$80/month** baseline); Provisioned `db.t3.medium`/`db.t4g.medium` (~**$250+/month**) | **30-day Free Trial (new users):** Up to 750 hours of `db.t3.medium` or `db.t4g.medium`, 10 million I/O requests, 1 GB database storage, and 1 GB backup storage. |
+| **[TigerGraph Cloud](https://tigergraph.com)** | Distributed, native parallel graph database and analytics platform engineered for real-time deep-link traversal, GSQL queries, and large-scale enterprise entity resolution. | **TigerGraph Savanna:** Consumption-based above free tier; Community Edition self-hosted is free up to 300 GB | **Free Cloud Tier (forever):** Up to TG-4 (32 vCPUs / 256 GB RAM max), 1 Read/Write + 2 Read-Only workspaces, 1 manual backup; auto-stops after 1 hr inactivity (terminated after 7 days). |
+| **[Ontotext GraphDB](https://ontotext.com)** | Enterprise semantic graph database compliant with W3C RDF and SPARQL standards featuring OWL inference reasoning, text mining, and Talk to Your Graph LLM capabilities. | **Standard / Enterprise Edition:** Per-server-CPU-core licensing (quote-based) | **GraphDB Free (forever):** Unlimited RDF statements/storage, capped at **2 concurrent database queries** at any time (requires free license). |
+| **[Exa (formerly Metaphor)](https://exa.ai)** | Neural search and semantic web knowledge graph API trained to retrieve, structure, and synthesize deep web entities and research documents for AI agents. | **Developer Plan:** Pay-as-you-go starting at **$5 minimum** prepaid credits ($4/1K Lite searches, $7/1K Auto searches) | **Starter Plan (free forever):** **$10/month** in free API credits (resets monthly, no rollover), 10 QPS, 50 active agent runs, plus $10 one-time onboarding bonus. |
+| **[Diffbot Knowledge Graph](https://diffbot.com)** | AI-constructed global knowledge graph continuously crawling and structuring billions of web entities (organizations, people, articles, products) into queryable graph APIs. | **Startup Plan:** Starts at **$299/month** (overages ~$0.001/credit) | **Free Plan (forever):** **10,000 credits/month** (1 credit/page extract, 25 credits/KG entity export or enhance), 1 concurrency thread, no credit card required. |
+| **[Glean](https://glean.com)** | Enterprise AI work assistant and knowledge graph indexing 100+ workplace SaaS apps, people relationships, and activity signals to deliver permission-aware answers. | **Enterprise Flex / Core:** Reportedly **$50–$75/user/month** (quote-based) | **No free tier or self-serve trial:** Evaluated via sales-led **30–90 day Proof of Concept (POC)** (typically a paid engagement). |
+| **[Guru](https://getguru.com)** | AI-powered enterprise knowledge management and wiki platform verifying organizational knowledge cards and surfacing contextual answers inside Slack, Teams, and browsers. | **Custom Enterprise:** Quote-based (last public self-serve rate was **$25/user/month** billed annually or **$30/user/month** monthly) | **No free tier or self-serve trial:** Evaluated via sales-led demo / custom pilot scoped with their team. |
 
 
 
